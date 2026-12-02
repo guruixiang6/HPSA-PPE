@@ -2,7 +2,7 @@
 
 **Human part-guided and scale-aware pseudo-label adaptation for cross-domain small personal protective equipment detection on construction sites**
 
-Ruixiang Gu, Xianjin Fang\*, Yunyun Sun, and Cheng He
+Ruixiang Gu, Xianjin Fang\*, Yunyun Sun, and Jinmeng Ma (马金萌)
 
 Anhui University of Science and Technology, Huainan 232001, China
 
@@ -143,7 +143,7 @@ The complete training integration is distributed under [GNU AGPL-3.0](LICENSE). 
 ```bibtex
 @unpublished{gu2026hpsappe,
   title  = {Human part-guided and scale-aware pseudo-label adaptation for cross-domain small personal protective equipment detection on construction sites},
-  author = {Gu, Ruixiang and Fang, Xianjin and Sun, Yunyun and He, Cheng},
+  author = {Gu, Ruixiang and Fang, Xianjin and Sun, Yunyun and Ma, Jinmeng},
   year   = {2026},
   note   = {Automation in Construction, Under Review},
   url    = {https://github.com/guruixiang6/HPSA-PPE}
