@@ -1,0 +1,83 @@
+{
+  "taus": [
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7
+  ],
+  "cppe_val": {
+    "0.50": {
+      "precision": 94.59,
+      "recall": 64.94,
+      "f1": 77.01,
+      "small_recall": 34.69,
+      "boxes": 370
+    },
+    "0.55": {
+      "precision": 94.82,
+      "recall": 64.56,
+      "f1": 76.82,
+      "small_recall": 34.69,
+      "boxes": 367
+    },
+    "0.60": {
+      "precision": 95.07,
+      "recall": 64.38,
+      "f1": 76.77,
+      "small_recall": 34.29,
+      "boxes": 365
+    },
+    "0.65": {
+      "precision": 95.03,
+      "recall": 63.82,
+      "f1": 76.36,
+      "small_recall": 34.29,
+      "boxes": 362
+    },
+    "0.70": {
+      "precision": 95.0,
+      "recall": 63.45,
+      "f1": 76.08,
+      "small_recall": 34.29,
+      "boxes": 360
+    }
+  },
+  "chv_val": {
+    "0.50": {
+      "precision": 87.99,
+      "recall": 59.43,
+      "f1": 70.95,
+      "small_recall": 28.3,
+      "boxes": 358
+    },
+    "0.55": {
+      "precision": 88.76,
+      "recall": 58.11,
+      "f1": 70.24,
+      "small_recall": 26.89,
+      "boxes": 347
+    },
+    "0.60": {
+      "precision": 89.25,
+      "recall": 56.42,
+      "f1": 69.13,
+      "small_recall": 25.94,
+      "boxes": 335
+    },
+    "0.65": {
+      "precision": 89.7,
+      "recall": 55.85,
+      "f1": 68.84,
+      "small_recall": 25.94,
+      "boxes": 330
+    },
+    "0.70": {
+      "precision": 90.15,
+      "recall": 55.28,
+      "f1": 68.54,
+      "small_recall": 25.94,
+      "boxes": 325
+    }
+  }
+}

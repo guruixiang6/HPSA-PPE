@@ -1,0 +1,221 @@
+{
+  "source_fit_images": 280,
+  "source_cal_images": 120,
+  "variants": {
+    "score_only_5v": {
+      "label": "仅置信度阈值 (5视角)",
+      "source_tau_high": 0.5,
+      "sh17_cal_120": {
+        "roc_auc": 0.665,
+        "pr_auc": 0.2716,
+        "precision": 78.07,
+        "recall": 38.03,
+        "f1": 51.15,
+        "small_recall": 16.13,
+        "predicted": 114,
+        "tp": 89,
+        "added_boxes": 0,
+        "added_tp": 0,
+        "added_fp": 0
+      },
+      "cppe_val_100": {
+        "roc_auc": 0.743,
+        "pr_auc": 0.485,
+        "precision": 94.87,
+        "recall": 61.78,
+        "f1": 74.83,
+        "small_recall": 33.88,
+        "predicted": 351,
+        "tp": 333,
+        "added_boxes": 0,
+        "added_tp": 0,
+        "added_fp": 0
+      },
+      "chv_val_133": {
+        "roc_auc": 0.6713,
+        "pr_auc": 0.5856,
+        "precision": 91.05,
+        "recall": 53.77,
+        "f1": 67.62,
+        "small_recall": 25.47,
+        "predicted": 313,
+        "tp": 285,
+        "added_boxes": 0,
+        "added_tp": 0,
+        "added_fp": 0
+      }
+    },
+    "mlp_3view": {
+      "label": "3层MLP (三视角无翻转)",
+      "source_tau_high": 0.91,
+      "sh17_cal_120": {
+        "roc_auc": 0.7044,
+        "pr_auc": 0.33,
+        "precision": 77.59,
+        "recall": 38.46,
+        "f1": 51.43,
+        "small_recall": 16.13,
+        "predicted": 116,
+        "tp": 90,
+        "added_boxes": 2,
+        "added_tp": 1,
+        "added_fp": 1
+      },
+      "cppe_val_100": {
+        "roc_auc": 0.7205,
+        "pr_auc": 0.6613,
+        "precision": 94.94,
+        "recall": 62.71,
+        "f1": 75.53,
+        "small_recall": 33.88,
+        "predicted": 356,
+        "tp": 338,
+        "added_boxes": 5,
+        "added_tp": 5,
+        "added_fp": 0
+      },
+      "chv_val_133": {
+        "roc_auc": 0.7214,
+        "pr_auc": 0.6527,
+        "precision": 90.68,
+        "recall": 55.09,
+        "f1": 68.54,
+        "small_recall": 25.47,
+        "predicted": 322,
+        "tp": 292,
+        "added_boxes": 9,
+        "added_tp": 7,
+        "added_fp": 2
+      }
+    },
+    "logreg_5view": {
+      "label": "逻辑回归 (五视角22维)",
+      "source_tau_high": 0.54,
+      "sh17_cal_120": {
+        "roc_auc": 0.7523,
+        "pr_auc": 0.3573,
+        "precision": 76.8,
+        "recall": 41.03,
+        "f1": 53.48,
+        "small_recall": 16.13,
+        "predicted": 125,
+        "tp": 96,
+        "added_boxes": 11,
+        "added_tp": 7,
+        "added_fp": 4
+      },
+      "cppe_val_100": {
+        "roc_auc": 0.7047,
+        "pr_auc": 0.6388,
+        "precision": 95.08,
+        "recall": 64.56,
+        "f1": 76.91,
+        "small_recall": 34.69,
+        "predicted": 366,
+        "tp": 348,
+        "added_boxes": 15,
+        "added_tp": 15,
+        "added_fp": 0
+      },
+      "chv_val_133": {
+        "roc_auc": 0.6945,
+        "pr_auc": 0.6371,
+        "precision": 89.47,
+        "recall": 57.74,
+        "f1": 70.18,
+        "small_recall": 26.89,
+        "predicted": 342,
+        "tp": 306,
+        "added_boxes": 29,
+        "added_tp": 21,
+        "added_fp": 8
+      }
+    },
+    "rf_5view": {
+      "label": "随机森林 (五视角22维)",
+      "source_tau_high": 0.49,
+      "sh17_cal_120": {
+        "roc_auc": 0.7721,
+        "pr_auc": 0.381,
+        "precision": 77.24,
+        "recall": 40.6,
+        "f1": 53.22,
+        "small_recall": 16.13,
+        "predicted": 123,
+        "tp": 95,
+        "added_boxes": 9,
+        "added_tp": 6,
+        "added_fp": 3
+      },
+      "cppe_val_100": {
+        "roc_auc": 0.8076,
+        "pr_auc": 0.6914,
+        "precision": 95.0,
+        "recall": 63.45,
+        "f1": 76.08,
+        "small_recall": 33.88,
+        "predicted": 360,
+        "tp": 342,
+        "added_boxes": 9,
+        "added_tp": 9,
+        "added_fp": 0
+      },
+      "chv_val_133": {
+        "roc_auc": 0.6742,
+        "pr_auc": 0.618,
+        "precision": 89.64,
+        "recall": 57.17,
+        "f1": 69.82,
+        "small_recall": 25.47,
+        "predicted": 338,
+        "tp": 303,
+        "added_boxes": 25,
+        "added_tp": 18,
+        "added_fp": 7
+      }
+    },
+    "mlp_5view_ours": {
+      "label": "Residual-SAR 3层MLP (五视角22维)",
+      "source_tau_high": 0.6,
+      "sh17_cal_120": {
+        "roc_auc": 0.7308,
+        "pr_auc": 0.3736,
+        "precision": 76.98,
+        "recall": 41.45,
+        "f1": 53.89,
+        "small_recall": 17.2,
+        "predicted": 126,
+        "tp": 97,
+        "added_boxes": 12,
+        "added_tp": 8,
+        "added_fp": 4
+      },
+      "cppe_val_100": {
+        "roc_auc": 0.7193,
+        "pr_auc": 0.6308,
+        "precision": 95.07,
+        "recall": 64.38,
+        "f1": 76.77,
+        "small_recall": 34.29,
+        "predicted": 365,
+        "tp": 347,
+        "added_boxes": 14,
+        "added_tp": 14,
+        "added_fp": 0
+      },
+      "chv_val_133": {
+        "roc_auc": 0.6946,
+        "pr_auc": 0.6063,
+        "precision": 89.25,
+        "recall": 56.42,
+        "f1": 69.13,
+        "small_recall": 25.94,
+        "predicted": 335,
+        "tp": 299,
+        "added_boxes": 22,
+        "added_tp": 14,
+        "added_fp": 8
+      }
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "inference_deployment": {
+    "params": 3014163,
+    "params_M": 3.014,
+    "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+    "fp16_bs1": {
+      "ms_per_img": 8.713,
+      "fps": 114.8
+    },
+    "fp16_bs16": {
+      "ms_per_img": 0.392,
+      "fps": 2550.9
+    },
+    "fp32_bs1": {
+      "ms_per_img": 5.184,
+      "fps": 192.9
+    },
+    "fp32_bs16": {
+      "ms_per_img": 0.593,
+      "fps": 1686.9
+    },
+    "gflops": 8.21,
+    "weight_size_mb": 5.96,
+    "cpu_4thread_bs1": {
+      "ms_per_img": 56.02,
+      "fps": 17.9
+    }
+  },
+  "training_wall_clock_seconds": {
+    "cppe": {
+      "baseline_ws": {
+        "mean_sec": 250.8,
+        "runs": 3
+      },
+      "sahi_ws": {
+        "mean_sec": 245.1,
+        "runs": 3
+      },
+      "ddt": {
+        "mean_sec": 288.9,
+        "runs": 3
+      },
+      "diffalign": {
+        "mean_sec": 332.8,
+        "runs": 3
+      },
+      "mgpl": {
+        "mean_sec": 302.2,
+        "runs": 3
+      },
+      "hpsa_ppe": {
+        "mean_sec": 301.1,
+        "runs": 3
+      },
+      "oracle": {
+        "mean_sec": 233.6,
+        "runs": 2
+      }
+    },
+    "chv": {
+      "baseline_ws": {
+        "mean_sec": 256.5,
+        "runs": 3
+      },
+      "sahi_ws": {
+        "mean_sec": 247.0,
+        "runs": 3
+      },
+      "ddt": {
+        "mean_sec": 299.4,
+        "runs": 3
+      },
+      "diffalign": {
+        "mean_sec": 332.6,
+        "runs": 3
+      },
+      "mgpl": {
+        "mean_sec": 299.1,
+        "runs": 3
+      },
+      "hpsa_ppe": {
+        "mean_sec": 319.5,
+        "runs": 3
+      },
+      "oracle": {
+        "mean_sec": 236.2,
+        "runs": 2
+      }
+    },
+    "gdut": {
+      "hpsa_ppe": {
+        "mean_sec": 313.6,
+        "runs": 1
+      }
+    }
+  },
+  "pose_coverage": {
+    "cppe_train": {
+      "images": 700,
+      "pose_hit_images": 635,
+      "pose_hit_rate_pct": 90.71,
+      "avg_people_per_img": 1.68
+    },
+    "cppe_val": {
+      "images": 100,
+      "pose_hit_images": 92,
+      "pose_hit_rate_pct": 92.0,
+      "avg_people_per_img": 1.71
+    },
+    "chv_train": {
+      "images": 1064,
+      "pose_hit_images": 1053,
+      "pose_hit_rate_pct": 98.97,
+      "avg_people_per_img": 2.71
+    },
+    "chv_val": {
+      "images": 133,
+      "pose_hit_images": 133,
+      "pose_hit_rate_pct": 100.0,
+      "avg_people_per_img": 2.66
+    },
+    "gdut_train": {
+      "images": 1422,
+      "pose_hit_images": 1397,
+      "pose_hit_rate_pct": 98.24,
+      "avg_people_per_img": 4.63
+    },
+    "gdut_val": {
+      "images": 159,
+      "pose_hit_images": 155,
+      "pose_hit_rate_pct": 97.48,
+      "avg_people_per_img": 4.62
+    }
+  }
+}

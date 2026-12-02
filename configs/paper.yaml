@@ -1,0 +1,27 @@
+# Fixed paper protocol. Benchmark runners set task-specific epoch counts.
+seed: 42
+epochs: 30
+imgsz: 640
+roi_imgsz: 320
+source_batch: 8
+target_batch: 8
+optimizer: "AdamW"
+lr: 0.0001
+weight_decay: 0.0005
+target_loss_weight: 0.5
+amp: true
+workers: 4
+baseline_conf: 0.5
+candidate_conf: 0.1
+sar_high: 0.75
+sar_low: 0.35
+eta: 0.2
+flip_probability: 0.5
+device: "cuda:0"
+teacher: "./weights/sh17_yolo8n.pt"
+pose: "./weights/yolov8n-pose.pt"
+source: "./datasets/sh17"
+source_yaml: "./datasets/sh17/sh17.yaml"
+target: "./datasets/cppe"
+target_yaml: "./datasets/cppe/data.yaml"
+target_archive: "./datasets/archives/construction-ppe.zip"

@@ -1,0 +1,85 @@
+{
+  "manifests": {
+    "sh17": {
+      "train": {
+        "images": 6479,
+        "manifest_sha256": "3368da6a4b68a9cf0a7b994e2ce106b1b59afadfb9475acb2a6cd9292c6bc5e5"
+      },
+      "sar_fit": {
+        "images": 280,
+        "manifest_sha256": "13bc046caef7789506e7785b2f6a468fcddcbd8ced0d74447409e0691bea6100"
+      },
+      "sar_calibration": {
+        "images": 120,
+        "manifest_sha256": "d4697dce57a56449fbc6674b528104b866c072a54ef67ea389115583b14bb02e"
+      }
+    },
+    "cppe": {
+      "adapt": {
+        "images": 700,
+        "manifest_sha256": "d00f1a2101037a23066950ede6c46cda190e8e2842107df8b4a06fe5b4b0373e"
+      },
+      "val": {
+        "images": 100,
+        "manifest_sha256": "4108c51f11fb40f28c54554962230dcac0aaa9ec04a343d30997f751e7d7b25c"
+      },
+      "test": {
+        "images": 200,
+        "manifest_sha256": "9f144a305608010ca3e95b67509f814c814908a964e2859358e79ed7b31b2491"
+      }
+    },
+    "chv": {
+      "adapt": {
+        "images": 1064,
+        "manifest_sha256": "50c97af1443e324d1d3ee3faa0dc6d388fb4caab9bdb012ed7e9451ba1ad5943"
+      },
+      "val": {
+        "images": 133,
+        "manifest_sha256": "fa37ada1b9187a34548469730d0fbc5a58f785e012e588ee16e83c3778571cfb"
+      },
+      "test": {
+        "images": 133,
+        "manifest_sha256": "21a0ed49a46d692950e3772266781c053c4d51a62d6b8c16391cb56745976574"
+      }
+    }
+  },
+  "sh17": {
+    "train_order": "Archived prepared SH17 training manifest, lossless WebP names",
+    "sar_membership": "Archived source-only manifests, cross-checked against five-view candidate cache keys",
+    "image_sha256_scope": "Frozen digests for 400 original SAR images. Original source-training hashes may be calculated from the official SH17 archive.",
+    "sar_fit_calibration_exact_overlap": 0
+  },
+  "cppe": {
+    "release": "november-2026-1000",
+    "archive_sha256": "e5817aa9c73f33e525d76ca6bc6af4e4eac9dcea9bcfef1cfd1a71c09fbc1232",
+    "recorded_test_exact_overlap": {
+      "target_train": 0,
+      "target_val": 0
+    },
+    "recorded_exact_overlap_with_sh17_train_on_cppe_adapt_val": {
+      "target_train": 0,
+      "target_val": 0
+    },
+    "official_train_near_duplicate_pairs": 0,
+    "perceptual_hash": {
+      "bits": 63,
+      "max_hamming_distance": 7,
+      "max_aspect_difference": 0.12,
+      "max_gray_mae": 9
+    },
+    "perceptual_scope": "800 official training images (adapt plus validation)"
+  },
+  "chv": {
+    "cross_partition_exact_overlap": {
+      "adapt_val": 0,
+      "adapt_test": 0,
+      "val_test": 0
+    },
+    "recorded_source_overlap": {
+      "train_val_exact_overlap": 0,
+      "train_sh17_exact_overlap": 0,
+      "val_sh17_exact_overlap": 0
+    },
+    "membership": "Cross-checked two independent experiment records and all originals from the matching CHV package"
+  }
+}

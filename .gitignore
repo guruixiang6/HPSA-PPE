@@ -1,0 +1,45 @@
+# Local datasets, generated benchmark artifacts and upstream dependencies
+/datasets/
+/weights/
+/outputs/
+/runs/
+/cache/
+/logs/
+/third_party/
+/validation/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+*.pkl
+*.npz
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.log
+*.tmp
+*.part
+
+# Python, tooling and editors
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Unpublished and locally rendered materials
+/manuscript/
+/reports/
+*.pdf
+*.docx
+*.tex
+*.bib
