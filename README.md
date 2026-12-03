@@ -6,7 +6,7 @@ Ruixiang Gu, Xianjin Fang\*, Yunyun Sun, and Jinmeng Ma (马金萌)
 
 Anhui University of Science and Technology, Huainan 232001, China
 
-\* Corresponding author. Manuscript under review at *Automation in Construction* (2026).
+\* Corresponding author. Manuscript submitted for review (2026).
 
 HPSA-PPE adapts personal protective equipment (PPE) detectors to unlabeled construction sites. **PGR** uses head, hand and torso landmarks to propose two-scale crops and applies truncation-aware fusion. **Residual-SAR** fits and freezes a 22-feature, five-view residual refiner on source images and uses it to add candidates to the high-confidence set. **PG-ST** combines part-aware zoom, photometric augmentation, Smooth-BN EMA and two progressive pseudo-label refreshes. Deployment exports a single detector with its original topology and no additional inference FLOPs from the adaptation modules.
 
@@ -145,7 +145,7 @@ The complete training integration is distributed under [GNU AGPL-3.0](LICENSE). 
   title  = {Human part-guided and scale-aware pseudo-label adaptation for cross-domain small personal protective equipment detection on construction sites},
   author = {Gu, Ruixiang and Fang, Xianjin and Sun, Yunyun and Ma, Jinmeng},
   year   = {2026},
-  note   = {Automation in Construction, Under Review},
+  note   = {Manuscript submitted for review},
   url    = {https://github.com/guruixiang6/HPSA-PPE}
 }
 ```
